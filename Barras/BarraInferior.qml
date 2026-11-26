@@ -1,5 +1,7 @@
 import QtQuick
-import Quickshell
+
+
+
 import "../Temas"
 import "../Modulos"
 
